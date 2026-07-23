@@ -1,0 +1,93 @@
+<div class="detalle-container">
+  
+  <!-- Banner / Cabecera del Juego -->
+  <section class="game-header">
+    <button class="btn-back" onclick="navegar('home')">&larr; Volver al Inicio</button>
+    
+    <div class="header-content">
+      <img id="juego-img" src="" alt="Portada del Juego" class="juego-poster">
+      
+      <div class="juego-info">
+        <h2 id="juego-titulo">Cargando...</h2>
+        <p id="juego-categoria" class="tag">Categoría</p>
+        <p id="juego-descripcion" class="descripcion">Descripción del juego...</p>
+        
+        <!-- Resumen de Calificación -->
+        <div class="rating-box">
+          <div class="score-number" id="juego-score">0.0</div>
+          <div class="stars-display">
+            <div id="juego-estrellas" class="stars"></div>
+            <span id="juego-total-resenas" class="total-reviews">0 reseñas registradas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pestañas de Navegación (Reseñas / Foro) -->
+  <section class="community-section">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="cambiarTab('resenas')">Reseñas y Calificaciones</button>
+      <button class="tab-btn" onclick="cambiarTab('foro')">Foro de Discusión</button>
+    </div>
+
+    <!-- Pestaña 1: Reseñas -->
+    <div id="tab-resenas" class="tab-content active">
+      <div id="lista-resenas" class="cards-list">
+        <!-- Se llena dinámicamente con JS -->
+      </div>
+
+      <!-- Formulario para agregar Reseña -->
+      <form id="form-resena" class="form-box">
+        <h3>Publicar tu Reseña</h3>
+        <div class="form-group">
+          <label>Nombre de usuario:</label>
+          <input type="text" id="resena-usuario" required placeholder="Ej: GamerPana_99">
+        </div>
+        
+        <div class="form-group">
+          <label>Tu Calificación:</label>
+          <div class="star-rating-picker" id="star-picker">
+            <span data-value="1">&#9733;</span>
+            <span data-value="2">&#9733;</span>
+            <span data-value="3">&#9733;</span>
+            <span data-value="4">&#9733;</span>
+            <span data-value="5">&#9733;</span>
+          </div>
+          <input type="hidden" id="resena-rating" value="5">
+        </div>
+
+        <div class="form-group">
+          <label>Tu Crítica:</label>
+          <textarea id="resena-comentario" rows="3" required placeholder="¿Qué te pareció el juego?"></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Enviar Reseña</button>
+      </form>
+    </div>
+
+    <!-- Pestaña 2: Foro -->
+    <div id="tab-foro" class="tab-content">
+      <div id="lista-foro" class="cards-list">
+        <!-- Se llena dinámicamente con JS -->
+      </div>
+
+      <!-- Formulario para agregar mensaje al Foro -->
+      <form id="form-foro" class="form-box">
+        <h3>Participar en la Comunidad</h3>
+        <div class="form-group">
+          <label>Nombre de usuario:</label>
+          <input type="text" id="foro-usuario" required placeholder="Ej: PlayerOne">
+        </div>
+        
+        <div class="form-group">
+          <label>Mensaje o Comentario:</label>
+          <textarea id="foro-mensaje" rows="3" required placeholder="Escribe tu opinión o duda sobre el juego..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit btn-foro">Publicar en Foro</button>
+      </form>
+    </div>
+  </section>
+
+</div>
