@@ -10,7 +10,12 @@
       <div class="juego-info">
         <h2 id="juego-titulo">Cargando...</h2>
         <p id="juego-categoria" class="tag">Categoría</p>
-        <p id="juego-descripcion" class="descripcion">Descripción del juego...</p>
+        
+        <!-- Resumen del Juego -->
+        <div class="summary-box">
+          <h4>Resumen del Juego</h4>
+          <p id="juego-descripcion" class="descripcion">Cargando sinopsis...</p>
+        </div>
         
         <!-- Resumen de Calificación -->
         <div class="rating-box">
@@ -19,6 +24,17 @@
             <div id="juego-estrellas" class="stars"></div>
             <span id="juego-total-resenas" class="total-reviews">0 reseñas registradas</span>
           </div>
+        </div>
+
+        <!-- Caja de Compra Estilo Steam -->
+        <div class="steam-buy-box">
+          <div class="buy-info">
+            <h3>Comprar <span id="buy-juego-titulo">Juego</span></h3>
+            <span id="buy-juego-precio" class="buy-price">$0.00 USD</span>
+          </div>
+          <button id="btn-abrir-compra" class="btn-steam-buy">
+            🛒 Comprar ahora
+          </button>
         </div>
       </div>
     </div>
@@ -33,11 +49,8 @@
 
     <!-- Pestaña 1: Reseñas -->
     <div id="tab-resenas" class="tab-content active">
-      <div id="lista-resenas" class="cards-list">
-        <!-- Se llena dinámicamente con JS -->
-      </div>
+      <div id="lista-resenas" class="cards-list"></div>
 
-      <!-- Formulario para agregar Reseña -->
       <form id="form-resena" class="form-box">
         <h3>Publicar tu Reseña</h3>
         <div class="form-group">
@@ -68,11 +81,8 @@
 
     <!-- Pestaña 2: Foro -->
     <div id="tab-foro" class="tab-content">
-      <div id="lista-foro" class="cards-list">
-        <!-- Se llena dinámicamente con JS -->
-      </div>
+      <div id="lista-foro" class="cards-list"></div>
 
-      <!-- Formulario para agregar mensaje al Foro -->
       <form id="form-foro" class="form-box">
         <h3>Participar en la Comunidad</h3>
         <div class="form-group">
@@ -89,5 +99,80 @@
       </form>
     </div>
   </section>
+
+  <!-- MODAL DE COMPRA SIMULADA ESTILO STEAM -->
+  <div id="modal-pago" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3>🎮 Simulación de Compra en Línea</h3>
+        <button id="btn-cerrar-modal" class="btn-close-modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Paso 1: Formulario de Pago -->
+        <div id="paso-formulario">
+          <div class="order-summary">
+            <img id="modal-juego-img" src="" alt="Juego" class="modal-thumb">
+            <div>
+              <h4 id="modal-juego-titulo">Cargando...</h4>
+              <p>Total a pagar: <strong id="modal-juego-precio" class="highlight-price">$0.00 USD</strong></p>
+            </div>
+          </div>
+
+          <form id="form-pago-steam">
+            <div class="form-group">
+              <label>Método de Pago:</label>
+              <select id="metodo-pago" class="form-control-steam">
+                <option value="tarjeta">💳 Tarjeta de Crédito / Débito</option>
+                <option value="paypal">🅿️ PayPal</option>
+                <option value="steam">🎮 Saldo de Cartera Steam</option>
+              </select>
+            </div>
+
+            <div id="campos-tarjeta">
+              <div class="form-group">
+                <label>Nombre del Titular:</label>
+                <input type="text" class="form-control-steam" required placeholder="Como aparece en la tarjeta">
+              </div>
+              <div class="form-group">
+                <label>Número de Tarjeta:</label>
+                <input type="text" class="form-control-steam" required placeholder="4532 •••• •••• 8892" maxlength="19">
+              </div>
+              <div class="form-row">
+                <div class="form-group col">
+                  <label>Vencimiento:</label>
+                  <input type="text" class="form-control-steam" required placeholder="MM/AA">
+                </div>
+                <div class="form-group col">
+                  <label>CVV:</label>
+                  <input type="password" class="form-control-steam" required placeholder="123" maxlength="4">
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-footer">
+              <button type="button" id="btn-cancelar-pago" class="btn-steam-cancel">Cancelar</button>
+              <button type="submit" class="btn-steam-confirm">Pagar y Adquirir</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Paso 2: Pantalla de Carga -->
+        <div id="paso-loading" class="status-step" style="display: none;">
+          <div class="steam-spinner"></div>
+          <h4>Procesando transacción con la red bancaria...</h4>
+          <p>Por favor no cierres ni recargues la ventana.</p>
+        </div>
+
+        <!-- Paso 3: Éxito -->
+        <div id="paso-exito" class="status-step" style="display: none;">
+          <div class="success-icon">✓</div>
+          <h3>¡Compra Completada!</h3>
+          <p>El juego se ha añadido correctamente a tu biblioteca.</p>
+          <button id="btn-finalizar-compra" class="btn-steam-confirm">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
 </div>

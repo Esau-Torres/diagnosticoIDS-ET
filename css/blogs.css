@@ -167,3 +167,222 @@
   background: #ff6b00;
   color: #fff;
 }
+
+/* --- Resumen y Caja de Compra --- */
+.summary-box {
+  background: #10121b;
+  border-left: 4px solid #00ffcc;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 4px;
+}
+
+.summary-box h4 {
+  color: #00ffcc;
+  margin-bottom: 0.4rem;
+}
+
+.steam-buy-box {
+  background: linear-gradient(90deg, #1b2838 0%, #101a24 100%);
+  border: 1px solid #2a475e;
+  border-radius: 8px;
+  padding: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.buy-info h3 {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.buy-price {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #a4d007;
+  display: block;
+}
+
+.btn-steam-buy {
+  background: linear-gradient(90deg, #75b022 0%, #588a1b 100%);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-steam-buy:hover {
+  background: linear-gradient(90deg, #8ed028 0%, #6ba620 100%);
+  box-shadow: 0 0 12px rgba(164, 208, 7, 0.4);
+}
+
+/* --- MODAL DE PAGO (Estilo Steam UI) --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.modal-container {
+  background: #171a21;
+  border: 1px solid #2a475e;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 520px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+  overflow: hidden;
+}
+
+.modal-header {
+  background: #1b2838;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #2a475e;
+}
+
+.modal-header h3 {
+  color: #66c0f4;
+  font-size: 1.1rem;
+}
+
+.btn-close-modal {
+  background: none;
+  border: none;
+  color: #c6d4df;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.order-summary {
+  display: flex;
+  gap: 1rem;
+  background: #0e141d;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.2rem;
+  align-items: center;
+}
+
+.modal-thumb {
+  width: 70px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.highlight-price {
+  color: #a4d007;
+  font-size: 1.2rem;
+}
+
+.form-control-steam {
+  width: 100%;
+  padding: 0.7rem;
+  background: #0b0e14;
+  border: 1px solid #2a475e;
+  color: #f3f3f3;
+  border-radius: 4px;
+  margin-top: 0.3rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-group.col {
+  flex: 1;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn-steam-cancel {
+  background: #2a475e;
+  color: #c6d4df;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-steam-confirm {
+  background: #a4d007;
+  color: #000;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Pantalla de Carga y Éxito */
+.status-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.steam-spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #2a475e;
+  border-top: 5px solid #66c0f4;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1.5rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  background: #a4d007;
+  color: #000;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
