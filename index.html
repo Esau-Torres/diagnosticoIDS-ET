@@ -1,11 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Enemigo | Reseñas y Visualización de Juegos</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fuente estilo gaming -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Motiva+Sans&family=Orbitron:wght@600;800&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>hi</h1>
+
+  <!-- Navegación -->
+  <header class="navbar">
+    <div class="logo">
+      <h1>EL <span>PANA</span></h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#destacados">Destacados</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <span class="badge">Juego Destacado de la Semana</span>
+      <h2>CYBERPUNK 2077: PHANTOM LIBERTY</h2>
+      <p class="hero-desc">Descubre el análisis definitivo sobre la expansión más ambiciosa. ¿Vale la pena volver a Night City?</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="verResena('Cyberpunk 2077')">Leer Reseña Completa</button>
+        <span class="score-badge">9.5 / 10</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Catálogo / Juegos -->
+  <section id="catalogo" class="container">
+    <h3 class="section-title">Análisis y Reseñas Recientes</h3>
+    
+    <!-- Filtros por categoría -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="action">Acción</button>
+      <button class="filter-btn" data-filter="rpg">RPG</button>
+      <button class="filter-btn" data-filter="indie">Indie</button>
+    </div>
+
+    <!-- Grid de Juegos -->
+    <div class="games-grid">
+
+      <!-- Card 1 -->
+      <article class="game-card" data-category="action">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" alt="Elden Ring">
+          <span class="card-score">9.8</span>
+        </div>
+        <div class="card-content">
+          <span class="tag">Action RPG</span>
+          <h4>Elden Ring: Shadow of the Erdtree</h4>
+          <p>Un desafío formidable que perfecciona la fórmula de las Tierras Intermedias.</p>
+          <button class="btn btn-secondary" onclick="verResena('Elden Ring')">Ver Análisis</button>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="game-card" data-category="rpg">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=600&q=80" alt="Baldur's Gate 3">
+          <span class="card-score">10</span>
+        </div>
+        <div class="card-content">
+          <span class="tag">RPG / Estrategia</span>
+          <h4>Baldur's Gate 3</h4>
+          <p>Una obra maestra del rol donde cada decisión moldea tu camino por completo.</p>
+          <button class="btn btn-secondary" onclick="verResena('Baldur\'s Gate 3')">Ver Análisis</button>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="game-card" data-category="indie">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80" alt="Hollow Knight">
+          <span class="card-score">9.2</span>
+        </div>
+        <div class="card-content">
+          <span class="tag">Indie / Metroidvania</span>
+          <h4>Hollow Knight</h4>
+          <p>Atmósfera sublime, combate preciso y un mundo lleno de misterios por descubrir.</p>
+          <button class="btn btn-secondary" onclick="verResena('Hollow Knight')">Ver Análisis</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Modal para Visualización de Reseñas -->
+  <div id="review-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h3 id="modal-title">Título del Juego</h3>
+      <div id="modal-body">
+        <!-- El contenido se cargará dinámicamente con JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 <strong>EL ENEMIGO</strong>. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
