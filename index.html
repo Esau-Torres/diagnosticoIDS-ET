@@ -17,7 +17,6 @@
 
     <!-- Link exclusivo para el CSS de la vista cargada -->
     <link id="view-styles" rel="stylesheet" href="" />
-
   </head>
   <body>
     <!-- Navegación -->
@@ -29,8 +28,8 @@
         <ul>
           <li><a href="#">Saldo: $0.00</a></li>
           <li><a href="#" data-view="home">Inicio</a></li>
-          <li><a href="#" data-view="destacados">Destacados</a></li>
           <li><a href="#" data-view="catalogo">Catálogo</a></li>
+          <li><a href="#" data-view="biblioteca">Biblioteca</a></li>
         </ul>
       </nav>
     </header>
@@ -39,10 +38,95 @@
     <main id="content-layout"></main>
 
     <!-- Footer -->
-    <footer>
-      <p>
-        &copy; 2026 <strong>EL PANA</strong>. Todos los derechos reservados.
-      </p>
+    <footer class="main-footer">
+      <div class="footer-container">
+        <!-- Columna 1: Info & Redes -->
+        <div class="footer-col footer-brand">
+          <div class="logo">
+            <h2>EL <span>PANA</span></h2>
+          </div>
+          <p class="brand-desc">
+            Tu portal gaming definitivo. Análisis imparciales, críticas de la
+            comunidad y las últimas novedades sobre la industria.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Discord" title="Comunidad Discord"
+              ><i class="fa-brands fa-discord"></i
+            ></a>
+            <a href="#" aria-label="Twitch" title="Canal de Twitch"
+              ><i class="fa-brands fa-twitch"></i
+            ></a>
+            <a href="#" aria-label="YouTube" title="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="X" title="Síguenos en X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="#" aria-label="Steam" title="Grupo de Steam"
+              ><i class="fa-brands fa-steam"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces Rápidos -->
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#" onclick="navegar('home')">Inicio</a></li>
+            <li><a href="#" onclick="navegar('home')">Juego Destacado</a></li>
+            <li><a href="#" onclick="navegar('home')">Catálogo Completo</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Categorías Populares -->
+        <div class="footer-col">
+          <h4>Géneros</h4>
+          <ul>
+            <li><a href="#" onclick="navegar('home')">Action RPG</a></li>
+            <li><a href="#" onclick="navegar('home')">Estrategia</a></li>
+            <li>
+              <a href="#" onclick="navegar('home')">Indie & Metroidvania</a>
+            </li>
+            <li><a href="#" onclick="navegar('home')">Lanzamientos 2026</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Newsletter / Boletín -->
+        <div class="footer-col footer-newsletter">
+          <h4>Únete al Club</h4>
+          <p>
+            Recibe los mejores análisis y ofertas directamente en tu correo.
+          </p>
+          <form
+            onsubmit="
+              event.preventDefault();
+              alert('¡Gracias por suscribirte!');
+              this.reset();
+            "
+          >
+            <div class="newsletter-input-group">
+              <input type="email" placeholder="tu_email@gamer.com" required />
+              <button type="submit" aria-label="Suscribirse">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Barra Inferior de Derechos y Legales -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <p>
+            &copy; 2026 <strong>EL PANA</strong>. Todos los derechos reservados.
+          </p>
+          <div class="legal-links">
+            <a href="#">Privacidad</a>
+            <a href="#">Términos de uso</a>
+            <a href="#">Contacto</a>
+          </div>
+        </div>
+      </div>
     </footer>
 
     <script src="js/main.js"></script>

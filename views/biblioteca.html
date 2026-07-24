@@ -1,0 +1,53 @@
+<div class="biblioteca-container">
+
+  <!-- Encabezado de la Biblioteca -->
+  <header class="library-header">
+    <div class="user-stats-card">
+      <div class="user-avatar">
+        <i class="fa-solid fa-gamepad"></i>
+      </div>
+      <div class="user-info-text">
+        <h2>Biblioteca de <span class="highlight">ElPana_Gamer</span></h2>
+        <div class="stats-pills">
+          <span class="pill"><strong id="stat-total-juegos">4</strong> Juegos en propiedad</span>
+          <span class="pill"><strong id="stat-horas">184 hrs</strong> Tiempo jugado</span>
+          <span class="pill"><strong id="stat-logros">42/80</strong> Logros obtenidos</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Filtros y Búsqueda -->
+  <section class="library-controls">
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="library-search" placeholder="Buscar en mi biblioteca..." oninput="filtrarBiblioteca()">
+    </div>
+
+    <div class="filter-tabs">
+      <button class="lib-filter-btn active" data-status="all" onclick="filtrarPorEstado('all', this)">Todos</button>
+      <button class="lib-filter-btn" data-status="installed" onclick="filtrarPorEstado('installed', this)">Instalados</button>
+      <button class="lib-filter-btn" data-status="favorites" onclick="filtrarPorEstado('favorites', this)">⭐ Favoritos</button>
+    </div>
+  </section>
+
+  <!-- Grid de Juegos Comprados -->
+  <main class="library-grid" id="lista-biblioteca">
+    <!-- Se llena dinámicamente desde js/biblioteca.js -->
+  </main>
+
+  <!-- MODAL DE DETALLES Y LOGROS DEL JUEGO -->
+  <div id="modal-game-detail" class="modal-overlay">
+    <div class="modal-container library-modal">
+      <div class="modal-header">
+        <h3 id="modal-game-title">Detalles del Juego</h3>
+        <button class="btn-close-modal" onclick="cerrarModalBiblioteca()">&times;</button>
+      </div>
+
+      <div class="modal-body" id="modal-game-body">
+        <!-- Renderizado dinámico de detalles y logros -->
+      </div>
+    </div>
+  </div>
+
+</div>

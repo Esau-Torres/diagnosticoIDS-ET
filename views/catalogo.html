@@ -1,0 +1,78 @@
+<section id="catalogo" class="container">
+  <h3 class="section-title">Análisis y Reseñas Recientes</h3>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="action">Acción</button>
+    <button class="filter-btn" data-filter="rpg">RPG</button>
+    <button class="filter-btn" data-filter="indie">Indie</button>
+  </div>
+
+  <div class="games-grid">
+    <article class="game-card" data-category="action">
+      <div class="card-media">
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80"
+          alt="Elden Ring"
+        />
+        <span class="card-score">9.8</span>
+      </div>
+      <div class="card-content">
+        <span class="tag">Action RPG</span>
+        <h4>Elden Ring: Shadow of the Erdtree</h4>
+        <p>
+          Un desafío formidable que perfecciona la fórmula de las Tierras
+          Intermedias.
+        </p>
+        <button class="btn btn-secondary" onclick="verResena('Elden Ring')">
+          Críticas del juego
+        </button>
+      </div>
+    </article>
+
+    <article class="game-card" data-category="rpg">
+      <div class="card-media">
+        <img
+          src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=600&q=80"
+          alt="Baldur's Gate 3"
+        />
+        <span class="card-score">10</span>
+      </div>
+      <div class="card-content">
+        <span class="tag">RPG / Estrategia</span>
+        <h4>Baldur's Gate 3</h4>
+        <p>
+          Una obra maestra del rol donde cada decisión moldea tu camino por
+          completo.
+        </p>
+        <button
+          class="btn btn-secondary"
+          onclick="verResena('Baldur\'s Gate 3')"
+        >
+          Críticas del juego
+        </button>
+      </div>
+    </article>
+
+    <article class="game-card" data-category="indie">
+      <div class="card-media">
+        <img
+          src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80"
+          alt="Hollow Knight"
+        />
+        <span class="card-score">9.2</span>
+      </div>
+      <div class="card-content">
+        <span class="tag">Indie / Metroidvania</span>
+        <h4>Hollow Knight</h4>
+        <p>
+          Atmósfera sublime, combate preciso y un mundo lleno de misterios por
+          descubrir.
+        </p>
+        <button class="btn btn-secondary" onclick="verResena('Hollow Knight')">
+          Críticas del juego
+        </button>
+      </div>
+    </article>
+  </div>
+</section>

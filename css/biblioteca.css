@@ -1,0 +1,287 @@
+.biblioteca-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  color: #f0f3f8;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Header & Stats */
+.library-header {
+  background: linear-gradient(135deg, #181b29 0%, #0f111a 100%);
+  border: 1px solid #2a2e45;
+  border-radius: 12px;
+  padding: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.user-stats-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.user-avatar {
+  width: 65px;
+  height: 65px;
+  background: linear-gradient(135deg, #00ffcc 0%, #8a2be2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: #000;
+}
+
+.user-info-text h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-info-text .highlight {
+  color: #00ffcc;
+}
+
+.stats-pills {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: #0f111a;
+  border: 1px solid #2a2e45;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.pill strong {
+  color: #fff;
+}
+
+/* Controls (Búsqueda y Filtros) */
+.library-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #181b29;
+  border: 1px solid #2a2e45;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  min-width: 280px;
+}
+
+.search-box i {
+  color: #94a3b8;
+  margin-right: 0.6rem;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: #fff;
+  outline: none;
+  width: 100%;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.lib-filter-btn {
+  background: #181b29;
+  border: 1px solid #2a2e45;
+  color: #94a3b8;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lib-filter-btn.active, .lib-filter-btn:hover {
+  background: #00ffcc;
+  color: #000;
+  font-weight: bold;
+}
+
+/* Grid de Juegos */
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.8rem;
+}
+
+.lib-card {
+  background: #181b29;
+  border: 1px solid #2a2e45;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.lib-card:hover {
+  transform: translateY(-4px);
+  border-color: #00ffcc;
+}
+
+.lib-card-media {
+  position: relative;
+  height: 170px;
+}
+
+.lib-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn-fav {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  color: #666;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.btn-fav.active {
+  color: #ffc107;
+}
+
+.status-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.status-badge.installed {
+  background: rgba(0, 255, 204, 0.2);
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+.status-badge.not-installed {
+  background: rgba(148, 163, 184, 0.2);
+  border: 1px solid #94a3b8;
+  color: #94a3b8;
+}
+
+.lib-card-content {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.lib-card-content h4 {
+  font-size: 1.1rem;
+  margin: 0.4rem 0;
+  color: #fff;
+}
+
+.lib-card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 1.2rem;
+}
+
+.lib-card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-play {
+  flex: 2;
+  background: #00ffcc;
+  color: #000;
+  border: none;
+  padding: 0.6rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-download {
+  flex: 2;
+  background: #75b022;
+  color: #fff;
+  border: none;
+  padding: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-details {
+  flex: 1;
+  background: #2a2e45;
+  color: #fff;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Modal de Logros */
+.library-modal .modal-game-summary {
+  background: #0f111a;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.achievements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #0f111a;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border-left: 3px solid #444;
+}
+
+.achievement-item.unlocked {
+  border-left-color: #00ffcc;
+}
+
+.ach-icon {
+  font-size: 1.4rem;
+}
