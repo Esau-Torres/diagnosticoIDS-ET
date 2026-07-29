@@ -1,0 +1,93 @@
+/* 1. Contenedor padre (#login): Centra la tarjeta horizontal y verticalmente */
+#login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 180px);
+  padding: 2rem 1rem;
+}
+
+/* 2. Tarjeta de Login (Alineada al tema de Steam) */
+.login-container {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--accent-cyan);
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 380px; /* Ancho profesional en lugar de 19rem */
+}
+
+.login-container h2 {
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  color: var(--text-bright);
+  font-size: 1.8rem;
+  margin-bottom: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* Formulario */
+#loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* 3. Inputs del Login (Aislados para evitar interferencias) */
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--accent-cyan);
+  border-radius: 8px;
+  color: var(--text-bright);
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al seleccionar campo */
+.login-container input[type="text"]:focus,
+.login-container input[type="password"]:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 8px rgba(102, 192, 244, 0.3);
+}
+
+/* 4. Botón con estilo Steam */
+.login-container button {
+  width: 100%;
+  padding: 0.85rem;
+  background: linear-gradient(90deg, #47bfff, #1a70c1);
+  color: var(--text-bright);
+  border: none;
+  border-radius: 8px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.login-container button:hover {
+  background:  #2a475e;
+
+  transform: translateY(-1px);
+}
+
+.btn-link{
+  display: flex;
+  font-size:small;
+  color: #FFF;
+  margin-top: 1rem;
+  align-items: end;
+  justify-content: end;
+  cursor: pointer;
+}
+.btn-link:hover{
+  text-decoration: underline;
+  color: var(--accent-cyan);
+}
